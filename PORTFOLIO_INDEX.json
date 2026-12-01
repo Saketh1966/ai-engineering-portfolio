@@ -1,0 +1,139 @@
+{
+  "author": "Pochampally Saketh",
+  "institution": "IIT Kharagpur (B.S. Hons. Physics)",
+  "github_profile": "https://github.com/Saketh1966",
+  "projects": [
+    {
+      "id": 1,
+      "name": "LLMRouter",
+      "repo": "llm-router",
+      "category": "AI Infrastructure & Observability",
+      "url": "https://github.com/Saketh1966/llm-router",
+      "screenshot": "assets/screenshots/01_llm_router.png",
+      "tests": "11/11 pytest passed (4.73s) + Vite build",
+      "benchmarks": "0.439 ms P50 overhead, 93.66x cache speedup, 97.37% simulated cost savings",
+      "stack": ["Python", "FastAPI", "Redis", "SQLite", "React", "TypeScript"]
+    },
+    {
+      "id": 2,
+      "name": "RepoMind",
+      "repo": "repomind",
+      "category": "AI Engineering & Agents",
+      "url": "https://github.com/Saketh1966/repomind",
+      "screenshot": "assets/screenshots/02_repomind.png",
+      "tests": "3/3 pytest passed (2.67s) + Vite build",
+      "benchmarks": "300.82 ms parse+index (18 files, 64 symbols, 2,585 LOC), 0.73 ms P50 hybrid search",
+      "stack": ["Tree-sitter", "FastAPI", "Qdrant", "BM25", "React", "TypeScript"]
+    },
+    {
+      "id": 3,
+      "name": "AgentForge",
+      "repo": "agentforge",
+      "category": "AI Engineering & Agents",
+      "url": "https://github.com/Saketh1966/agentforge",
+      "screenshot": "assets/screenshots/03_agentforge.png",
+      "tests": "2/2 pytest passed (2.96s) + Vite build",
+      "benchmarks": "37.694 ms compile, 92.666 ms P50 multi-agent simulated run",
+      "stack": ["LangGraph", "FastAPI", "PostgreSQL/SQLite", "React", "TypeScript"]
+    },
+    {
+      "id": 4,
+      "name": "QuantLab",
+      "repo": "quantlab",
+      "category": "Quant & Scientific Computing",
+      "url": "https://github.com/Saketh1966/quantlab",
+      "screenshot": "assets/screenshots/04_quantlab.png",
+      "tests": "3/3 pytest passed (6.70s) + Vite build",
+      "benchmarks": "69.57 ms 3-asset backtest, 279.25 ms 4-fold walk-forward, 70.06 ms 500-path Monte Carlo",
+      "stack": ["Python", "NumPy", "SciPy", "scikit-learn", "FastAPI", "React"]
+    },
+    {
+      "id": 5,
+      "name": "TensorLite",
+      "repo": "tensorlite",
+      "category": "ML & Deep Learning",
+      "url": "https://github.com/Saketh1966/tensorlite",
+      "screenshot": "assets/screenshots/05_tensorlite.png",
+      "tests": "6/6 pytest passed (13.07s) + Vite build",
+      "benchmarks": "197.55 ms spirals training (100.0% acc) vs 256.45 ms PyTorch CPU baseline",
+      "stack": ["NumPy", "Autograd", "FastAPI", "React", "TypeScript"]
+    },
+    {
+      "id": 6,
+      "name": "ResearchOS",
+      "repo": "research-os",
+      "category": "AI Engineering & Agents",
+      "url": "https://github.com/Saketh1966/research-os",
+      "screenshot": "assets/screenshots/06_research_os.png",
+      "tests": "2/2 pytest passed (1.34s) + Vite build",
+      "benchmarks": "0.335 ms avg discovery, 0.014 ms avg citation verification",
+      "stack": ["FastAPI", "arXiv/OpenAlex", "PyPDF", "BibTeX", "React", "TypeScript"]
+    },
+    {
+      "id": 7,
+      "name": "DataPilot",
+      "repo": "datapilot",
+      "category": "AI Product & Data Workspaces",
+      "url": "https://github.com/Saketh1966/datapilot",
+      "screenshot": "assets/screenshots/07_datapilot.png",
+      "tests": "2/2 pytest passed (11.24s) + Vite build",
+      "benchmarks": "11.15 ms profile (1,000 rows), 25.14 ms read-only SQL, 10.73 ms AST Python sandbox",
+      "stack": ["Pandas", "SQLite", "SciPy", "FastAPI", "React", "TypeScript"]
+    },
+    {
+      "id": 8,
+      "name": "ModelArena",
+      "repo": "model-arena",
+      "category": "AI Infrastructure & Observability",
+      "url": "https://github.com/Saketh1966/model-arena",
+      "screenshot": "assets/screenshots/08_model_arena.png",
+      "tests": "1/1 pytest passed (1.00s) + Vite build",
+      "benchmarks": "165.07 ms 3-model evaluation suite (simulated providers)",
+      "stack": ["Python", "FastAPI", "Evaluation Harnesses", "React", "TypeScript"]
+    },
+    {
+      "id": 9,
+      "name": "API Sentinel",
+      "repo": "api-sentinel",
+      "category": "AI Infrastructure & Observability",
+      "url": "https://github.com/Saketh1966/api-sentinel",
+      "screenshot": "assets/screenshots/09_api_sentinel.png",
+      "tests": "1/1 pytest passed (1.19s) + Vite build",
+      "benchmarks": "29.5 ms ingest 500 OTel spans, 0.059 ms root cause analysis",
+      "stack": ["OpenTelemetry", "Prometheus", "FastAPI", "React", "TypeScript"]
+    },
+    {
+      "id": 10,
+      "name": "NeuralScope",
+      "repo": "neuralscope",
+      "category": "ML & Deep Learning",
+      "url": "https://github.com/Saketh1966/neuralscope",
+      "screenshot": "assets/screenshots/10_neuralscope.png",
+      "tests": "1/1 pytest passed (23.06s) + Vite build",
+      "benchmarks": "7075.05 ms 50-epoch hook run (95.2% val acc, healthy_fit, 2,594 params)",
+      "stack": ["PyTorch", "Forward/Backward Hooks", "FastAPI", "React", "TypeScript"]
+    },
+    {
+      "id": 11,
+      "name": "ProductPulse",
+      "repo": "product-pulse",
+      "category": "AI Product & Data Workspaces",
+      "url": "https://github.com/Saketh1966/product-pulse",
+      "screenshot": "assets/screenshots/11_product_pulse.png",
+      "tests": "3/3 pytest passed (9.43s) + Vite build",
+      "benchmarks": "0.0396 ms two-proportion Z-test, 0.1108 ms power calculator, 0.0105 ms RICE sort",
+      "stack": ["SciPy", "FastAPI", "React", "TypeScript", "PM Case Study"]
+    },
+    {
+      "id": 12,
+      "name": "PhysicsLab AI",
+      "repo": "physicslab-ai",
+      "category": "Quant & Scientific Computing",
+      "url": "https://github.com/Saketh1966/physicslab-ai",
+      "screenshot": "assets/screenshots/12_physicslab_ai.png",
+      "tests": "3/3 pytest passed (1.53s) + Vite build",
+      "benchmarks": "1.603 ms 1D Schrodinger (2.5e-05 err), 9.648 ms RK4 (3e-06% drift vs 122.77% Euler), 25.919 ms 3-body Verlet",
+      "stack": ["NumPy", "SciPy", "ODE/PDE Solvers", "Monte Carlo", "FastAPI", "React"]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="50%" stop-color="#0f2342" />
+      <stop offset="100%" stop-color="#14323b" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="250" rx="18" fill="url(#bg)" />
+  <text x="64" y="100" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="44" font-weight="800">Pochampally Saketh — AI, ML, Quant &amp; Systems Portfolio</text>
+  <text x="64" y="144" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="20">12 Independent Full-Stack &amp; Scientific Open-Source Software Products | IIT Kharagpur Physics</text>
+  <text x="64" y="188" fill="#38bdf8" font-family="monospace" font-size="14">AI Engineering  •  Deep Learning Internals  •  Quant Backtesting  •  LLM Infra &amp; Evals  •  Computational Physics</text>
+</svg>
